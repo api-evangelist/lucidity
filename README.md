@@ -64,5 +64,93 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lucidity is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Lucidity provides cloud‑based health, safety and environmental (HSEQ) software solutions for industries such as construction, mining, manufacturing, government and energy. The platform, now part of Ideagen, offers digital forms, incident management, risk assessment, contractor safety, asset management and compliance tools, helping organisations digitise and streamline workplace safety processes. Lucidity’s solutions are delivered via a SaaS model with mobile apps and integrations for ISO compliance, data security and business intelligence.
+
+**Areas:** Company · Health · Safety · Software · SaaS
+
+## Lucidity on APIs.io
+
+Everything profiled for Lucidity is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lucidity/](https://apis.io/providers/lucidity/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lucidity Authentication](https://apis.io/security/lucidity/lucidity-authentication/)
+- [Lucidity Domain Security](https://apis.io/security/lucidity/lucidity-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.lucidity.io/)
+- [Getting started](https://www.lucidity.io/onboarding-packages-enterprise)
+- [Support](https://www.lucidity.io/contact-support)
+- [Changelog](https://www.lucidity.io/release-notes)
+- [Terms of service](https://www.lucidity.io/terms-and-conditions-qwilr-0)
+- [Privacy policy](https://www.lucidity.io/privacy-policy)
+- [Status](https://www.lucidity.io/status)
+
+## API Evangelist rating
+
+**Kin Score 21.6** — emerging · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 50.0 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 17.0 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lucidity/](https://apis.io/providers/lucidity/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lucidity: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lucidity/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
